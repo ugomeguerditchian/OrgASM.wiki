@@ -81,7 +81,7 @@ res.result will be modified (normally) by all the tools that have runned before.
 
 **You just need to return the res object**
 
-## Configuration file
+## 3 - Configuration file
 The configuration file must contains all the external inforamtion about the tool that you need.
 You can add them to the TOOLS section inside the configuration.yaml :
 ```yaml
