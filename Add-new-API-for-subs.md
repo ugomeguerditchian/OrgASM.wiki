@@ -112,7 +112,7 @@ API :
     trough_proxy: True
     max_workers: 2000
 ```
-
+**Objects 'activate' and 'api_key' are mandatory.**
 All you have to do is add your new API. **Name it with the name you gave to the script file inside /api!**
 
 _**Then you're good to go !**_
