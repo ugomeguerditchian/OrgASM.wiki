@@ -36,8 +36,8 @@ def main(domain, handler: handler, key: str):
 
 As you can see here you just need to return a list of subdomains.
 
-In the script the given handler as his own get def that will automaticlly work with the proxy.
-You can also make a check if the key is given : (example from hackertarget)
+In the script, the given handler has its own get def which will automatically work with proxies.
+You can also check whether the key is given: (hackertarget example)
 
 ```python
 import lib.custom_logger as custom_logger
@@ -85,7 +85,7 @@ def main(domain, handler: handler, key: str):
 Here you can see that i check if the key is set and if so, i modify the url.
 
 ## 3 - Configuration file
-After you finished the script to scrap the API you will need to add it to the configuration file.
+Once you've completed the script to scrap the API, you need to add it to the configuration file.
 
 In the "API" section you can see this :
 ```yaml
@@ -113,6 +113,6 @@ API :
     max_workers: 2000
 ```
 
-You just need to add your new API. **Name it with the name you given to the script file inside /api !**
+All you have to do is add your new API. **Name it with the name you gave to the script file inside /api!**
 
 _**Then you're good to go !**_
