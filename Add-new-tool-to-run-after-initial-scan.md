@@ -1,6 +1,8 @@
 # Getting started
 OrgASM let you easly add your tools after the initial scan completed. This will let you modify the res.result object that contains all the data of initial scans and previous runned tools.
 
+**You don't need to modify the orc.py !**
+
 ## 1 - Add the script inside /tools
 You need to create a .py script with an appealing name inside de tools folder.
 
