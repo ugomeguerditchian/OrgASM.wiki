@@ -133,7 +133,7 @@ ports_scanner:
         collumns: ["IP", "Ports"]
 ```
 The collumns object will determine (as you can imagine) the collumns of the table on the HTML export.
-The first key, like for this example above "IP" is related to the root items of the dict you returned example :
+The first key, like for this example above "IP" is **related to the root items** of the dict you returned example :
 ```python
 return_dict_of_ports_scanner={
     "1.1.1.1":{
